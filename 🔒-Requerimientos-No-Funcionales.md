@@ -40,12 +40,13 @@
 <hr class="border-border-200 border-t-0.5 my-3 mx-1.5">
 <h2 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">🌐 RNF08 — Compatibilidad</h2>
 <div class="overflow-x-auto w-full px-2 mb-6">
+
 Capa | Tecnología
 -- | --
 🎨 Frontend | Chrome, Firefox y Edge (versiones actuales)
 ⚙️ Backend | Java 21
 🗄️ Base de datos | PostgreSQL 14+
 
-</div><!--EndFragment-->
+
 </body>
 </html>
