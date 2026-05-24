@@ -1,4 +1,4 @@
-Funcionalidades concretas que el sistema debe realizar para satisfacer las necesidades de los usuarios.
+
 <html>
 <body>
 <!--StartFragment--><h2 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">👤 RF01 — Registro de Paciente</h2>
