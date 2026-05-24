@@ -26,11 +26,22 @@ Autor | Rol
 🛠️ Administrador | Gestiona usuarios, roles y el catálogo de especialidades
 
 
+# 🛠️ Stack Tecnológico
 
-🛠️ Stack Tecnológico
-CapaTecnología🎨 FrontendAngular⚙️ BackendSpring Boot (Java 21)🗄️ Base de datosPostgreSQL 14+ (Supabase)🔐 SeguridadJWT (access token 1h + refresh token 24h)☁️ DespliegueVercel (frontend) + Render (backend)
+Capa | Tecnología
+-- | -- 
+🎨 Frontend | Angular
+⚙️ Backen | Spring Boot (Java 21)
+🗄️ Base de datos | PostgreSQL 14+ (Supabase)
+🔐 Seguridad | JWT (access token 1h + refresh token 24h)
+☁️ Despliegue | Vercel (frontend) + Render (backend)
+
+#
 
 📚 Páginas de esta Wiki
+
+#
+
 #PáginaDescripción1🏥 [Introducción](https://github.com/solartedaniers/Citas-Medicas-/wiki/%F0%9F%8F%A5-MediCitas-%E2%80%94-Sistema-de-Gesti%C3%B3n-de-Citas-M%C3%A9dicas/Home)Descripción general del proyecto2✅ [Requerimientos Funcionales](https://github.com/solartedaniers/Citas-Medicas-/wiki/%F0%9F%8F%A5-MediCitas-%E2%80%94-Sistema-de-Gesti%C3%B3n-de-Citas-M%C3%A9dicas/2.-Requerimientos-Funcionales)Funcionalidades que debe tener el sistema3🔒 [Requerimientos No Funcionales](https://github.com/solartedaniers/Citas-Medicas-/wiki/%F0%9F%8F%A5-MediCitas-%E2%80%94-Sistema-de-Gesti%C3%B3n-de-Citas-M%C3%A9dicas/3.-Requerimientos-No-Funcionales)Atributos de calidad del sistema4📖 [Historias de Usuario](https://github.com/solartedaniers/Citas-Medicas-/wiki/%F0%9F%8F%A5-MediCitas-%E2%80%94-Sistema-de-Gesti%C3%B3n-de-Citas-M%C3%A9dicas/4.-Historias-de-Usuario)Funcionalidades desde la perspectiva del usuario5🎨 [Diseño](https://github.com/solartedaniers/Citas-Medicas-/wiki/%F0%9F%8F%A5-MediCitas-%E2%80%94-Sistema-de-Gesti%C3%B3n-de-Citas-M%C3%A9dicas/5.-Dise%C3%B1o)Vistas lógica, física, contexto y despliegue
 
 
