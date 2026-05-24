@@ -1,7 +1,9 @@
-Esta vista muestra cómo se relaciona con el mundo exterior. El círculo del centro representa todo mi sistema — Spring Boot más Angular — como una sola caja negra, y lo que rodea ese círculo son los cinco actores que interactúan con él desde afuera.
-El Paciente es el usuario final de la app. Él le entrega al sistema sus datos de registro, sus credenciales de login y la información cuando quiere agendar una cita. El sistema le responde con su token de seguridad, la lista de sus citas y las confirmaciones de lo que solicitó. Es la relación más frecuente — la que ocurre decenas de veces al día.
-El Profesional de la Salud tiene una relación diferente. Él no agenda, él atiende. Le envía al sistema sus horarios disponibles y los diagnósticos de sus pacientes. El sistema le devuelve su agenda del día y la lista de pacientes que tiene asignados. Es una relación bidireccional donde el médico informa y el sistema organiza.
-El Administrador es quien controla el tablero de mandos. No interactúa con citas directamente — su trabajo es gestionar usuarios, asignar roles y manejar las especialidades del catálogo. El sistema le devuelve reportes y listados que le permiten tener visibilidad completa de todo lo que ocurre.
-La Base de Datos aparece como actor externo porque desde la perspectiva de esta vista, es un sistema separado. MediCitas le envía todo lo que necesita persistir — citas, horarios, refresh tokens — y le consulta esos mismos datos cuando los necesita. Es la memoria permanente del sistema.
-El Servicio JWT es el guardián de seguridad. Cada vez que alguien inicia sesión, el sistema le pide que genere un token firmado. Cada vez que alguien hace una petición protegida, el sistema le pide que valide ese token. Es invisible para el usuario pero está presente en absolutamente cada interacción autenticada.
-Lo que esta vista deja claro de un vistazo es que MediCitas no existe solo — vive en una red de relaciones donde cada actor tiene un rol preciso y diferente. Ningún actor hace lo que hace otro, y el sistema es el coordinador central que recibe, procesa y responde a todos ellos de forma ordenada.
+🌐 Diagrama de Contexto
+
+
+🏗️ Vista Física (Componentes Internos)
+
+
+🧠 Vista Lógica
+
+☁️ Vista de Despliegue
