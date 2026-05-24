@@ -16,11 +16,15 @@
 <hr class="border-border-200 border-t-0.5 my-3 mx-1.5">
 <h2 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">👥 Actores del Sistema</h2>
 <div class="overflow-x-auto w-full px-2 mb-6">
-Actor | Rol
+
+
+
+Autor | Rol
 -- | --
-🧑‍🤝‍🧑 Paciente | Agenda, cancela y reprograma sus citas médicas
-🩺 Profesional de la Salud | Define horarios, atiende citas y registra diagnósticos
-🛠️ Administrador | Gestiona usuarios, roles y el catálogo de especialidades
+[🧑‍🤝‍🧑 Paciente] | Agenda, cancela y reprograma sus citas médicas
+[🩺 Profesional de la Salud] | Define horarios, atiende citas y registra diagnósticos
+[🛠️ Administrador] | Gestiona usuarios, roles y el catálogo de especialidades
+
 
 </div>
 <hr class="border-border-200 border-t-0.5 my-3 mx-1.5">
