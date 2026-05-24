@@ -83,32 +83,21 @@
 
 <html>
 <body>
-<!--StartFragment--><blockquote class="ml-2 border-l-4 border-border-300/10 pl-4 text-text-300"><p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">Esta vista muestra dónde vive realmente la aplicación cuando no está corriendo en una computadora local. Es el mapa de la <strong>infraestructura real</strong> que sostiene MediCitas en la nube.</p>
+<!--StartFragment--><blockquote class="ml-2 border-l-4 border-border-300/10 pl-4 text-text-300"><p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">Cuando diseñé este diagrama, quise mostrar algo muy concreto: dónde vive realmente mi aplicación cuando no está corriendo en mi computadora. No es código ni lógica de negocio — es el mapa de la infraestructura real que sostiene MediCitas en la nube.</p>
 </blockquote>
-<hr class="border-border-200 border-t-0.5 my-3 mx-1.5">
 
 <h3 class="text-text-100 mt-2 -mb-1 text-base font-bold">🔍 Recorrido de una Petición</h3>
-<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>Paso 1 — 🎨 Capa de Presentación (Vercel)</strong>
-El usuario abre la app desde su PC o celular. Se conecta a <strong>Vercel</strong> por HTTPS en el puerto 443, que entrega los archivos compilados de Angular — HTML, CSS y JavaScript listos para ejecutarse en el navegador. Hasta aquí no hay lógica de negocio, solo pantallas.</p>
-<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>Paso 2 — ⚙️ Capa de Lógica (Render)</strong>
-Cuando el usuario hace algo — iniciar sesión, agendar una cita, consultar horarios — Angular envía la petición a <strong>Render</strong>. Allí corre el JAR de Spring Boot dentro de un contenedor Docker, lo que garantiza que el entorno es siempre el mismo. Tomcat escucha internamente en el puerto 8081, pero Render pone un proxy enfrente que recibe en el 443 y redirige al 8081. Aquí también vive <strong>JwtUtil</strong>, que genera y valida los tokens de seguridad en cada petición.</p>
-<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>Paso 3 — 🗄️ Capa de Datos (Supabase)</strong>
-Cuando Spring Boot necesita guardar o consultar datos, se conecta a <strong>Supabase</strong> usando JDBC con SSL obligatorio. La conexión pasa primero por el Session Pooler en el puerto 6543, que administra las conexiones eficientemente para que la base de datos no se sature.</p>
-<hr class="border-border-200 border-t-0.5 my-3 mx-1.5">
-<h3 class="text-text-100 mt-2 -mb-1 text-base font-bold">📊 Tablas en la Base de Datos</h3>
-<div class="overflow-x-auto w-full px-2 mb-6">
-Tabla | Descripción
--- | --
-usuarios | Pacientes, profesionales y administradores
-citas | Registro de todas las citas del sistema
-especialidades | Catálogo de especialidades médicas
-horarios_disponibles | Bloques de atención por profesional
-menu_especialidades | Árbol jerárquico de especialidades
+* Lo organicé en capas porque así fluye una petición real. El usuario está arriba, la base de datos abajo, y en el medio dos servidores hacen todo el trabajo. Cada capa solo habla con la que tiene al lado — el navegador nunca toca la base de datos, y la base de datos nunca conoce al usuario directamente. Todo pasa por los canales correctos.
 
-</div>
+* El recorrido empieza cuando alguien abre la app desde su PC o celular. Ese dispositivo se conecta a Vercel, que es donde vive la interfaz visual de Angular. Vercel recibe al usuario por HTTPS en el puerto 443 y le entrega los archivos compilados de la app — HTML, CSS y JavaScript listos para ejecutarse en el navegador. Hasta aquí no hay lógica de negocio, solo pantallas.
+
+* Cuando el usuario hace algo — iniciar sesión, agendar una cita, consultar horarios — Angular envía una petición hacia Render, que es donde vive el backend. Render ejecuta el JAR de Spring Boot dentro de un contenedor Docker, lo que garantiza que el entorno es siempre el mismo. Dentro de ese JAR corre Tomcat, que es el servidor web embebido de Spring Boot. Tomcat escucha internamente en el puerto 8081, pero el mundo exterior nunca ve ese puerto — Render pone un proxy enfrente que recibe las peticiones en el puerto 443 y las redirige internamente al 8081. También vive aquí JwtUtil, que genera y valida los tokens de seguridad con cada petición.
+
+* Finalmente, cuando Spring Boot necesita guardar o consultar datos, se conecta a Supabase usando JDBC con SSL obligatorio. La conexión pasa primero por el Session Pooler en el puerto 6543, que administra las conexiones de forma eficiente para que la base de datos no se sature. Detrás del pooler está PostgreSQL con las cinco tablas del sistema: usuarios, citas, especialidades, horarios disponibles y el menú de especialidades.
+
 <hr class="border-border-200 border-t-0.5 my-3 mx-1.5">
 <blockquote class="ml-2 border-l-4 border-border-300/10 pl-4 text-text-300">
-<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">💡 <strong>Conclusión:</strong> Una arquitectura completamente en la nube donde nadie necesita tener nada instalado ni encendido para que la app funcione. Basta con compartir la URL de Vercel y cualquier persona puede usar MediCitas desde cualquier dispositivo.</p></blockquote><!--EndFragment-->
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">💡 <strong>Conclusión:</strong> El resultado es una arquitectura completamente en la nube, donde nadie necesita tener nada instalado ni encendido para que la app funcione. Basta con compartir la URL de Vercel y cualquier persona puede usar MediCitas desde cualquier dispositivo.</p></blockquote><!--EndFragment-->
 </body>
 </html>
 
