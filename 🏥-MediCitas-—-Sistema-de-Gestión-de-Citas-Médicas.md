@@ -38,23 +38,16 @@ Capa | Tecnología
 
 #
 
-#📚 Páginas de esta Wiki
+# 📚 Páginas de esta Wiki
 
-Pagina | Descripción
--- | -- 
-🏥 [Introducción] | Descripción general del proyecto
-✅ [Requerimientos Funcionales] | Funcionalidades que debe tener el sistema
-🔒 [Requerimientos No Funcionales] | Atributos de calidad del sistema
-📖 [Historias de Usuario] | Funcionalidades desde la perspectiva del usuario
-🎨 [Diseño] | Vistas lógica, física, contexto y despliegue
 
 Pagina | Descripción
 -- | -- 
 🏥 [Introducción](https://github.com/solartedaniers/Citas-Medicas-/wiki/%F0%9F%8F%A5-MediCitas-%E2%80%94-Sistema-de-Gesti%C3%B3n-de-Citas-M%C3%A9dicas/Home) | Descripción general del proyecto 
 ✅ [Requerimientos Funcionales](https://github.com/solartedaniers/Citas-Medicas-/wiki/%F0%9F%8F%A5-MediCitas-%E2%80%94-Sistema-de-Gesti%C3%B3n-de-Citas-M%C3%A9dicas/2.-Requerimientos-Funcionales) | Funcionalidades que debe tener el sistema
-🔒 [Requerimientos No Funcionales](https://github.com/solartedaniers/Citas-MeAdicas-/wiki/%F0%9F%8F%A5-MediCitas-%E2%80%94-Sistema-de-Gesti%C3%B3n-de-Citas-M%C3%A9dicas/3.-Requerimientos-No-Funcionales)Atributos de calidad del sistema
-📖 [Historias de Usuario](https://github.com/solartedaniers/Citas-Medicas-/wiki/%F0%9F%8F%A5-MediCitas-%E2%80%94-Sistema-de-Gesti%C3%B3n-de-Citas-M%C3%A9dicas/4.-Historias-de-Usuario)Funcionalidades desde la perspectiva del usuario
-🎨 [Diseño](https://github.com/solartedaniers/Citas-Medicas-/wiki/%F0%9F%8F%A5-MediCitas-%E2%80%94-Sistema-de-Gesti%C3%B3n-de-Citas-M%C3%A9dicas/5.-Dise%C3%B1o)Vistas lógica, física, contexto y despliegue
+🔒 [Requerimientos No Funcionales](https://github.com/solartedaniers/Citas-MeAdicas-/wiki/%F0%9F%8F%A5-MediCitas-%E2%80%94-Sistema-de-Gesti%C3%B3n-de-Citas-M%C3%A9dicas/3.-Requerimientos-No-Funcionales) | Atributos de calidad del sistema
+📖 [Historias de Usuario](https://github.com/solartedaniers/Citas-Medicas-/wiki/%F0%9F%8F%A5-MediCitas-%E2%80%94-Sistema-de-Gesti%C3%B3n-de-Citas-M%C3%A9dicas/4.-Historias-de-Usuario) | Funcionalidades desde la perspectiva del usuario
+🎨 [Diseño](https://github.com/solartedaniers/Citas-Medicas-/wiki/%F0%9F%8F%A5-MediCitas-%E2%80%94-Sistema-de-Gesti%C3%B3n-de-Citas-M%C3%A9dicas/5.-Dise%C3%B1o) | Vistas lógica, física, contexto y despliegue
 
 
 👨‍💻 Desarrollado como proyecto académico de Ingeniería de Software.
