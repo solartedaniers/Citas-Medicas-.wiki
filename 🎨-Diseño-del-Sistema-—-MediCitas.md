@@ -2,18 +2,9 @@
 
 <html>
 <body>
-<!--StartFragment--><blockquote class="ml-2 border-l-4 border-border-300/10 pl-4 text-text-300"><p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">Esta vista muestra cómo MediCitas se relaciona con el mundo exterior. El sistema — <strong>Spring Boot + Angular</strong> — actúa como una caja negra central, rodeada por cinco actores que interactúan con él desde afuera.</p>
+<!--StartFragment--><blockquote class="ml-2 border-l-4 border-border-300/10 pl-4 text-text-300"><p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">Esta vista muestra cómo se relaciona con el mundo exterior. El círculo del centro representa todo mi sistema — Spring Boot más Angular — como una sola caja negra, y lo que rodea ese círculo son los cinco actores que interactúan con él desde afuera.</p>
 </blockquote>
-<hr class="border-border-200 border-t-0.5 my-3 mx-1.5">
-<h3 class="text-text-100 mt-2 -mb-1 text-base font-bold">👥 Actores del Sistema</h3>
-<div class="overflow-x-auto w-full px-2 mb-6">
-Actor | Qué le envía al sistema | Qué recibe del sistema
--- | -- | --
-🧑‍🤝‍🧑 Paciente | Datos de registro, credenciales, solicitudes de citas | Token de seguridad, lista de citas, confirmaciones
-🩺 Profesional de la Salud | Horarios disponibles, diagnósticos | Agenda del día, lista de pacientes asignados
-🛠️ Administrador | Gestión de usuarios, roles y especialidades | Reportes y listados completos del sistema
-🗄️ Base de Datos | Responde consultas de datos | Recibe y persiste citas, horarios y refresh tokens
-🔐 Servicio JWT | Valida tokens en cada petición protegida | Genera tokens firmados al iniciar sesión
+
 
 </div>
 <hr class="border-border-200 border-t-0.5 my-3 mx-1.5">
