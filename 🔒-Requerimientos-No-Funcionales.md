@@ -47,6 +47,35 @@ Capa | Tecnología
 ⚙️ Backend | Java 21
 🗄️ Base de datos | PostgreSQL 14+
 
+<html>
+<body>
+<!--StartFragment--><h2 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">🌳 RNF09 — Recursividad Real</h2>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">El sistema debe implementar <strong>recursividad real</strong> tanto en:</p>
+<ul class="[li_&amp;]:mb-0 [li_&amp;]:mt-1 [li_&amp;]:gap-1 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc flex flex-col gap-1 pl-8 mb-3">
+<li class="font-claude-response-body whitespace-normal break-words pl-2"><strong>Backend:</strong> construcción del árbol en memoria con condición de rompimiento explícita</li>
+<li class="font-claude-response-body whitespace-normal break-words pl-2"><strong>Frontend:</strong> renderizado del árbol con <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">ng-template</code> auto-referencial</li>
+</ul>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">La profundidad del árbol debe ser <strong>ilimitada sin cambios de código</strong>.</p>
+<hr class="border-border-200 border-t-0.5 my-3 mx-1.5">
+<h2 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">📌 Resumen</h2>
+<div class="overflow-x-auto w-full px-2 mb-6">
+
+ID | Atributo | Descripción corta
+-- | -- | --
+RNF01 | 🛡️ Seguridad | BCrypt + JWT firmado
+RNF02 | ⚡ Rendimiento | Respuesta < 2 segundos
+RNF03 | 🖥️ Usabilidad | Interfaz responsive e intuitiva
+RNF04 | 🟢 Disponibilidad | 99% uptime en horario de atención
+RNF05 | 🧱 Mantenibilidad | Principios SOLID, capas separadas
+RNF06 | 📈 Escalabilidad | Nuevos roles/especialidades sin cambios estructurales
+RNF07 | 🔗 Integridad | Sin conflictos de horario
+RNF08 | 🌐 Compatibilidad | Java 21 + PostgreSQL 14+ + navegadores modernos
+RNF09 | 🌳 Recursividad | Árbol ilimitado sin cambios de código
+
+
+</body>
+</html>
+
 
 </body>
 </html>
