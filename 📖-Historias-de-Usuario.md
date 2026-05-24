@@ -1,26 +1,3 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>📖 Historias de Usuario</h1>
-
-Identificador | Nombre De Las Historias
--- | --
-HU001 | 🧑‍💼 Registro de Paciente
-HU002 | 🔑 Inicio de Sesión
-HU003 | 📅 Agendar Cita Médica
-HU004 | 🔄 Cancelar o Reprogramar Cita
-HU005 | 🗓️ Definir Horario de Disponibilidad
-HU006 | ✅ Completar Cita con Diagnóstico
-HU007 | 👥 Gestionar Usuarios del Sistema
-HU008 | 🏥 Gestionar Especialidades Médicas
-
-</body></html><!--EndFragment-->
-</body>
-</html># 📖 Historias de Usuario
-
-Identificador | Nombre De Las Historias
--- | --
-[[HU001](https://github.com/solartedaniers/Citas-Medicas-/issues/1)](https://github.com/solartedaniers/Citas-Medicas-/issues/1) | 🧑‍💼 Registro de Paciente
-# 📖 Historias de Usuario 
 
 Identificador| Nombre De Las Historias
 -- | --
