@@ -1,9 +1,9 @@
-🌐 Diagrama de Contexto
+# 🌐 Diagrama de Contexto
 
 
-🏗️ Vista Física (Componentes Internos)
+# 🏗️ Vista Física (Componentes Internos)
 
 
-🧠 Vista Lógica
+# 🧠 Vista Lógica
 
-☁️ Vista de Despliegue
+# ☁️ Vista de Despliegue
