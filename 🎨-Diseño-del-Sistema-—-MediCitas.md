@@ -41,16 +41,6 @@
 <!--StartFragment--><blockquote class="ml-2 border-l-4 border-border-300/10 pl-4 text-text-300"><p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">Esta vista muestra cómo está repartida la inteligencia del sistema por dentro. No se ve el código, no se ven las clases, no se ven las tablas — se ven los seis módulos funcionales que componen MediCitas y cómo conversan entre sí para hacer que todo funcione.</p>
 </blockquote>
 <hr class="border-border-200 border-t-0.5 my-3 mx-1.5">
-<h3 class="text-text-100 mt-2 -mb-1 text-base font-bold">🧩 Los Seis Módulos</h3>
-<div class="overflow-x-auto w-full px-2 mb-6">
-Módulo | Responsabilidad
--- | --
-📅 Gestión de Citas y Agendas | Coordinador central del negocio médico
-🔐 Autenticación y Seguridad | Guardián de entrada — valida identidad antes de cualquier operación sensible
-👥 Gestión de Usuarios y Perfiles | Provee el contexto del rol: paciente, médico o administrador
-🗓️ Gestión de Horarios | Expone los bloques de atención disponibles por profesional
-🏥 Gestión de Especialidades | Mantiene el catálogo/árbol de categorías médicas
-🗄️ Persistencia de Datos | Solo guarda y recupera — no toma decisiones ni aplica reglas
 
 </div>
 <hr class="border-border-200 border-t-0.5 my-3 mx-1.5">
