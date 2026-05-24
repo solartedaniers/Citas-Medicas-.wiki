@@ -26,27 +26,6 @@ Autor | Rol
 🛠️ Administrador | Gestiona usuarios, roles y el catálogo de especialidades
 
 
-</div>
-<hr class="border-border-200 border-t-0.5 my-3 mx-1.5">
-<blockquote class="ml-2 border-l-4 border-border-300/10 pl-4 text-text-300">
-<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">👨‍💻 Desarrollado como proyecto académico de Ingeniería de Software.</p></blockquote><!--EndFragment-->
-</body>
-</html>🩺 Introducción
-MediCitas es una aplicación web diseñada para modernizar la gestión de citas médicas en centros de salud. Permite a pacientes, profesionales de la salud y administradores coordinar la atención médica de forma eficiente, segura y sin errores.
-❓ Problema que resuelve
-Actualmente, muchos centros de salud gestionan las citas de forma manual o con sistemas poco eficientes, lo que genera:
-
-⏳ Pérdida de tiempo en la asignación de citas
-📋 Dificultad para organizar agendas
-🔍 Falta de control sobre disponibilidad de profesionales
-❌ Errores en la programación (citas duplicadas o mal asignadas)
-
-
-💡 Pregunta problema: ¿Cómo desarrollar una aplicación web que permita gestionar de manera eficiente la reserva, cancelación y administración de citas médicas entre pacientes y profesionales de salud?
-
-
-👥 Actores del Sistema
-ActorRol🧑‍🤝‍🧑 PacienteAgenda, cancela y reprograma sus citas médicas🩺 Profesional de la SaludDefine horarios, atiende citas y registra diagnósticos🛠️ AdministradorGestiona usuarios, roles y el catálogo de especialidades
 
 🛠️ Stack Tecnológico
 CapaTecnología🎨 FrontendAngular⚙️ BackendSpring Boot (Java 21)🗄️ Base de datosPostgreSQL 14+ (Supabase)🔐 SeguridadJWT (access token 1h + refresh token 24h)☁️ DespliegueVercel (frontend) + Render (backend)
