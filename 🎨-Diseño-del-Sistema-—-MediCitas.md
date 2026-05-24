@@ -40,11 +40,10 @@
 <body>
 <!--StartFragment--><blockquote class="ml-2 border-l-4 border-border-300/10 pl-4 text-text-300"><p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">Esta vista muestra cómo está repartida la inteligencia del sistema por dentro. No se ve el código, no se ven las clases, no se ven las tablas — se ven los seis módulos funcionales que componen MediCitas y cómo conversan entre sí para hacer que todo funcione.</p>
 </blockquote>
-<hr class="border-border-200 border-t-0.5 my-3 mx-1.5">
 
 </div>
 <hr class="border-border-200 border-t-0.5 my-3 mx-1.5">
-<h3 class="text-text-100 mt-2 -mb-1 text-base font-bold">🔍 Descripción de cada módulo</h3>
+<h3 class="text-text-100 mt-2 -mb-1 text-base font-bold"> # 🔍 Descripción de cada módulo</h3>
 <p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>📅 Gestión de Citas y Agendas</strong> — El componente con más conexiones, y tiene todo el sentido. Agendar una cita no es simple: antes de confirmarla, el sistema necesita saber quién eres (Autenticación), qué perfil tienes (Gestión de Usuarios), cuándo atiende el médico (Gestión de Horarios) y en qué especialidad trabaja (Gestión de Especialidades). Solo con todas esas respuestas puede proceder. Es el <strong>coordinador central</strong> del negocio médico.</p>
 <p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>🔐 Autenticación y Seguridad</strong> — El guardián de entrada. Antes de que cualquier operación sensible ocurra, este componente valida la identidad del usuario. No es cada módulo implementando su propia seguridad — hay una sola puerta y todos pasan por ella. Eso centraliza el control y evita que un módulo sea más permisivo que otro.</p>
 <p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>👥 Gestión de Usuarios y Perfiles</strong> — Provee el contexto de la persona autenticada. Saber que alguien tiene un token válido no es suficiente — el sistema también necesita saber si es paciente, médico o administrador para decidir qué puede ver y hacer.</p>
@@ -53,7 +52,7 @@
 <p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>🗄️ Persistencia de Datos</strong> — Intencionalmente el más silencioso. No toma decisiones ni aplica reglas — solo guarda y recupera. Todos los demás componentes le depositan información y le piden información, pero ninguno sabe cómo está almacenada por dentro. Esa separación es deliberada: si mañana se cambiara PostgreSQL por otra tecnología, <strong>este sería el único componente que se tocaría</strong>.</p>
 <hr class="border-border-200 border-t-0.5 my-3 mx-1.5">
 <blockquote class="ml-2 border-l-4 border-border-300/10 pl-4 text-text-300">
-<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">💡 <strong>Conclusión:</strong> MediCitas tiene una arquitectura donde cada módulo tiene una responsabilidad bien definida y diferente a la de los demás. Pueden evolucionar de forma independiente, pueden ser probados de forma independiente, y cuando algo falla es fácil identificar cuál de los seis es el responsable.</p></blockquote><!--EndFragment-->
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">💡 <strong>Conclusión:</strong> Lo que esta vista deja claro en conjunto es que MediCitas tiene una arquitectura donde cada módulo tiene una responsabilidad bien definida y diferente a la de los demás. Pueden evolucionar de forma independiente, pueden ser probados de forma independiente, y cuando algo falla es fácil identificar cuál de los seis es el responsable.</p></blockquote><!--EndFragment-->
 </body>
 </html>
 
