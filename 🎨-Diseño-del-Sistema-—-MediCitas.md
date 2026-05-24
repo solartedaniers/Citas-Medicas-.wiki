@@ -22,7 +22,7 @@
 </body>
 </html>
 
-#
+# 👁️ Vista De Contexto
 
 <img width="921" height="410" alt="image" src="https://github.com/user-attachments/assets/07cbafaa-dff3-470c-a747-8d1648319b9c" />
 
