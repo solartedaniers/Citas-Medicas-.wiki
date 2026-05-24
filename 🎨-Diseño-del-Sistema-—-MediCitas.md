@@ -87,7 +87,8 @@
 </blockquote>
 
 <h3 class="text-text-100 mt-2 -mb-1 text-base font-bold">🔍 Recorrido de una Petición</h3>
-* Lo organicé en capas porque así fluye una petición real. El usuario está arriba, la base de datos abajo, y en el medio dos servidores hacen todo el trabajo. Cada capa solo habla con la que tiene al lado — el navegador nunca toca la base de datos, y la base de datos nunca conoce al usuario directamente. Todo pasa por los canales correctos.
+
+* El usuario está arriba, la base de datos abajo, y en el medio dos servidores hacen todo el trabajo. Cada capa solo habla con la que tiene al lado — el navegador nunca toca la base de datos, y la base de datos nunca conoce al usuario directamente. Todo pasa por los canales correctos.
 
 * El recorrido empieza cuando alguien abre la app desde su PC o celular. Ese dispositivo se conecta a Vercel, que es donde vive la interfaz visual de Angular. Vercel recibe al usuario por HTTPS en el puerto 443 y le entrega los archivos compilados de la app — HTML, CSS y JavaScript listos para ejecutarse en el navegador. Hasta aquí no hay lógica de negocio, solo pantallas.
 
