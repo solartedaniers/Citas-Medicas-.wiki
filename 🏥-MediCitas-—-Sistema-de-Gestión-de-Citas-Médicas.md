@@ -21,9 +21,9 @@
 
 Autor | Rol
 -- | --
-[🧑‍🤝‍🧑 Paciente] | Agenda, cancela y reprograma sus citas médicas
-[🩺 Profesional de la Salud] | Define horarios, atiende citas y registra diagnósticos
-[🛠️ Administrador] | Gestiona usuarios, roles y el catálogo de especialidades
+🧑‍🤝‍🧑 Paciente | Agenda, cancela y reprograma sus citas médicas
+🩺 Profesional de la Salud | Define horarios, atiende citas y registra diagnósticos
+🛠️ Administrador | Gestiona usuarios, roles y el catálogo de especialidades
 
 
 </div>
